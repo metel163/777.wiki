@@ -1,4 +1,12 @@
-(*) Вас приветствует магазина Метелица!
+<?xml version="1.0" encoding="utf-16"?>
+<fsm xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="TestBot">
+     <states>
+    <state name="Start">
+      <transition input="start" next="DoNothing" action="Привет я тестовый бот" />
+    </state>
+ 
+    <state name="DoNothing">
+      <transition input="*" next="DoNothing" action="Вас приветствует магазина Метелица!
 Тут Вы можете преобрести товар в любое время дня и ночи! 
 ================================================
 ПЕРЕЗАКЛАДОВ НЕТ! ВСЕ АДРЕСА СДЕЛАНЫ НАДЁЖНЫЕ
@@ -24,4 +32,5 @@
 
 Для осуществления заказа укажите код нужного Вам товара. 
 Режим работы тех.поддержки: 
-с 10:00 до 15:00 по местному времени! 
+с 10:00 до 15:00 по местному времени! " />  
+     
